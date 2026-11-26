@@ -54,7 +54,7 @@ Diagnostic parameters and signals depend on the vehicle, ECU, adapter, and suppo
 CANForge uses a hybrid C++ and Python architecture:
 
 <p align="center">
-  <img src="assets/hardware/Waveshare_USB_to_CAN-A_Adapter.jpg"
+  <img src="assets/system_architecture.png"
        alt="Waveshare USB-CAN-A adapter"
        width="65%">
 </p>
