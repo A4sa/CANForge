@@ -1,6 +1,6 @@
 
  <p align="center">
-  <img src="assets/canforge-banner.png"
+  <img src="assets/icons/canforge-banner.png"
        alt="CANForge - Open-Source Vehicle CAN Bus Analyzer"
        width="100%">
 </p>
